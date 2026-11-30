@@ -40,7 +40,7 @@ public class OrderFragment extends Fragment {
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View view = inflater.inflate(R.layout.screen_order, container, false);
+        View view = inflater.inflate(R.layout.fragment_order, container, false);
 
         productViewModel = new ViewModelProvider(requireActivity()).get(ProductViewModel.class);
         orderViewModel = new ViewModelProvider(requireActivity()).get(OrderViewModel.class);

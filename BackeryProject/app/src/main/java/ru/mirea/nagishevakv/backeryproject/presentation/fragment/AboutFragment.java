@@ -24,7 +24,7 @@ public class AboutFragment extends Fragment {
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View view = inflater.inflate(R.layout.screen_about, container, false);
+        View view = inflater.inflate(R.layout.fragment_about, container, false);
 
         NavigationViewModel navViewModel = new ViewModelProvider(requireActivity()).get(NavigationViewModel.class);
 

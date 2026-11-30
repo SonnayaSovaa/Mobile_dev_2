@@ -36,7 +36,7 @@ public class CartFragment extends Fragment {
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View view = inflater.inflate(R.layout.screen_cart, container, false);
+        View view = inflater.inflate(R.layout.fragment_cart, container, false);
 
         productViewModel = new ViewModelProvider(requireActivity()).get(ProductViewModel.class);
         weatherViewModel = new ViewModelProvider(requireActivity()).get(WeatherViewModel.class);

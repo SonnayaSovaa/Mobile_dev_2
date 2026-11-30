@@ -23,7 +23,7 @@ public class OrdersHistoryFragment extends Fragment {
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
-        View view = inflater.inflate(R.layout.screen_orders_history, container, false);
+        View view = inflater.inflate(R.layout.fragment_orders_history, container, false);
 
         orderViewModel = new ViewModelProvider(requireActivity()).get(OrderViewModel.class);
 
